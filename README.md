@@ -145,7 +145,7 @@ tableside_restaurant_management/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/tableside_restaurant_management.git
+https://github.com/yeaminhossainfuhad-cloud/tableside_restaurant_management.git
 cd tableside_restaurant_management
 ```
 
