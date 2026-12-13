@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tableside – Restaurant Management System
 
 Full-stack web app for running a restaurant: customers browse the menu, fill a cart, place orders and track them;
@@ -113,3 +114,6 @@ or cancelled; statuses cannot move backwards.
 
 ## Screenshots
 Add screenshots of the menu, cart, checkout, order tracking, dashboard and food management to a `screenshots/` folder and link them here.
+=======
+# tableside_restaurant_management
+>>>>>>> 545f8d8959d534b319800ee4f5be001a5023628c
